@@ -24,7 +24,7 @@ Double-click the iTuner MSI installer and follow the wizard. After the installat
 
 A Windows Start menu item is added called "iTuner" and contains two shortcuts: one to run iTuner and one to [uninstall](#Uninstall) iTuner. Click the iTuner shortcut to start iTuner. If iTunes is not already running, iTuner will automatically start it and immediately minimize the iTunes window; while iTunes is initializing the iTuner splash screen is displayed:  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SplashScreen.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=118828 "SplashScreen.png")  
+![Indent40.png](docs/Images/SplashScreen.png "SplashScreen.png")  
 
 When iTuner is finished initializing both iTunes and itself, it will appear as an icon in the Windows System tray.  
 
