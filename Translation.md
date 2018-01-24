@@ -1,6 +1,6 @@
 ### iTuner Translation - Help Wanted!
 
-Are you fluent in English even though it's not your primary native language? Do you know what a .NET resource file is and how to modify one? Then you may be the perfect person to help translate and localize this project. I'm looking for a few great translators for this project. You'll need access to Visual Studio 2010 and should have experience translating from English to your preferred language. This is a free hobby project so I can't offer great fortunes but I can offer immeasurable fame and recognition by placing your name on the [acknowledgements](../Acknowledgements "Acknowledgements") page. Thank you!  
+Are you fluent in English even though it's not your primary native language? Do you know what a .NET resource file is and how to modify one? Then you may be the perfect person to help translate and localize this project. I'm looking for a few great translators for this project. You'll need access to Visual Studio 2010 and should have experience translating from English to your preferred language. This is a free hobby project so I can't offer great fortunes but I can offer immeasurable fame and recognition by placing your name on the [acknowledgements](https://github.com/stevencohn/iTuner/wiki/Acknowledgements "Acknowledgements") page. Thank you!  
 
 Please note all copyrights belong to the project owner.  
 
