@@ -5,7 +5,7 @@
 1.  [User Guide](User-Guide)
 2.  [Design and Implementation](Design-and-Implementation)
 3.  [Translation](Translation)
-4.  [Troubleshooting](https://ituner.codeplex.com/wikipage?title=Troubleshooting&referringTitle=Documentation)
+4.  [Troubleshooting](Troubleshooting)
 5.  [Acknowledgements](https://ituner.codeplex.com/wikipage?title=Acknowledgements&referringTitle=Documentation)
 
 #### Articles
