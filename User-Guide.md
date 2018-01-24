@@ -173,10 +173,10 @@ In the upper-left of this panel is an icon indicating the current source library
 
 ![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![SourceCD.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SourceCD.png "SourceCD.png") - currently playing a track from a CD  
 ![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![SourceMovie.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SourceMovie.png "SourceMovie.png") - currently playing a movie  
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SourcePodcast.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104986 "SourcePodcast.png") - currently playing a Podcast  
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SourceRadio.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104987 "SourceRadio.png") - currently playing a radio stream  
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SourceStore.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104988 "SourceStore.png") - currently playing from the iTunes store  
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SourceTVShow.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104989 "SourceTVShow.png") - currently playing a TV show  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![SourcePodcast.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SourcePodcast.png "SourcePodcast.png") - currently playing a Podcast  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![SourceRadio.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SourceRadio.png "SourceRadio.png") - currently playing a radio stream  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![SourceStore.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SourceStore.png "SourceStore.png") - currently playing from the iTunes store  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![SourceTVShow.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SourceTVShow.png "SourceTVShow.png") - currently playing a TV show  
 
 Note that the source icon is not displayed in the detail view.  
 
@@ -188,7 +188,7 @@ In the upper-right is the _Change View_ button that toggles between track playba
 
 While either the main window or the notify window is displayed, you can click the _Change View_ button to switch between the track view and the detail view. The detail view is shown here:  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![DetailPanel.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104981 "DetailPanel.png")  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![DetailPanel.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/DetailPanel.png "DetailPanel.png")  
 
 Ten of the most important pieces of information for the currently playing track are shown in thie view. Although the panel is often too narrow to display lengthy title and disk locations, you can hover the moues cursor over any field to display a tooltip showing the full information.  
 
@@ -202,7 +202,7 @@ Click the _Change View_ button again to switch back to the track view. If the ma
 
 Right-click the iTuner notify icon to display the context menu.  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![ContextMenu.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=121309 "ContextMenu.png")  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![ContextMenu.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/ContextMenu.png "ContextMenu.png")  
 
 On the context menu, you'll find the following actions.
 
@@ -248,7 +248,7 @@ During normal use, ripping CDs, creating and deleting play lists, the library te
 
 While a Librarian task is running in the background, the taskbar notify icon changes to one of the active icons shown above. You can also show the status of all running tasks by clicking the task panel view button.  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![TaskPanel.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=118830 "TaskPanel.png")  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![TaskPanel.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/TaskPanel.png "TaskPanel.png")  
 
 The librarian commands often take quite a while to complete; duplicate removal will take a couple of minutes for 10,000 tracks. So while you may invoke more than one command at a time, they are placed in a queue and executed one at a time. When a command is invoked, the menu item is disabled until that command completes. You may continue using iTunes and iTuner during this process. You may also stop iTuner at any time.  
 <a name="archive"></a>  
@@ -267,7 +267,7 @@ The Export feature has two primary purposes.  First, you may export iTunes trac
 
 There are many reasons why you may want to export tracks from iTunes and copy them to another location.  For example, you may have a number of children's songs that you wish to copy onto your child's little MP3 player.  The iTuner export feature allows you to export all tracks from the current album, by the current artist, or in the current playlist to any location and in any format.  You can also create a standard index file such as in the M3U format.  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png") ![ExportDialog2](http://download.codeplex.com/Download?ProjectName=ituner&DownloadId=369721)  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png") ![ExportDialog2](https://github.com/stevencohn/iTuner/blob/master/docs/Images/ExportDialog2.png)  
 
 This Export dialog shows the number of tracks to be exported and the source of those tracks: album, artist, or playlist.
 
@@ -297,7 +297,7 @@ Note that the media files referenced by the playlist file must exist.  If a fil
 
 Whereas the Export feature allows you to export tracks out of iTunes, convert them to any format, and store them in any location, the Synchronize feature is specifically designed to synchronize one or more iTunes playlists to a USB MP3 player.  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SynchronizeDialog.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=112502 "SynchronizeDialog.png")  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![SynchronizeDialog.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SynchronizeDialog.png "SynchronizeDialog.png")  
 
 The Synchronize dialog shows the available iTunes playlists, by default selecting the currently active playlist. The drop-down list on the right displays each USB device currently attached. Below that is shown some information regarding the currently selected device, including its assigned drive letter, model, and free space.  
 
