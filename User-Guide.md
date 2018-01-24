@@ -24,14 +24,14 @@ Double-click the iTuner MSI installer and follow the wizard. After the installat
 
 A Windows Start menu item is added called "iTuner" and contains two shortcuts: one to run iTuner and one to [uninstall](#Uninstall) iTuner. Click the iTuner shortcut to start iTuner. If iTunes is not already running, iTuner will automatically start it and immediately minimize the iTunes window; while iTunes is initializing the iTuner splash screen is displayed:  
 
-![Screenshot](docs/Images/ScreeShot.png)
+![Screenshot](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SplashScreen.png)
 
 When iTuner is finished initializing both iTunes and itself, it will appear as an icon in the Windows System tray.  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![PausedIcon.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104857 "PausedIcon.png") - indicates that iTunes is currently paused  
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![PlayingIcon.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104856 "PlayingIcon.png") - indicates that iTunes is currently playing  
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![PauseActive.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=118826 "PauseActive.png") - indicates that iTunes is currently paused and a background scanner is active  
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![PlayActive.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=118825 "PlayActive.png") - indicates that iTunes is currently playing and a background scanner is active  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![PausedIcon.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/PausedIcon.png "PausedIcon.png") - indicates that iTunes is currently paused  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![PlayingIcon.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/PlayingIcon.png "PlayingIcon.png") - indicates that iTunes is currently playing  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![PauseActive.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/PauseActive.png "PauseActive.png") - indicates that iTunes is currently paused and a background scanner is active  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![PlayActive.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/PlayActive.png "PlayActive.png") - indicates that iTunes is currently playing and a background scanner is active  
 
 For Windows 7 users, you may find it convenient to customize the Windows taskbar Notification area icons so that the iTuner icon is always visible rather than hidden away.
 
@@ -47,7 +47,7 @@ For Windows 7 users, you may find it convenient to customize the Windows taskbar
 
 Click the notify icon to display the iTuner main window. This window is shown here with its three area noted:  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![AppWindow.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=121304 "AppWindow.png")  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![AppWindow.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/AppWindow.png "AppWindow.png")  
 
 At the top of this window is shown the current track information. This panel is further explained in the [Notify Window](#NotifyWindow) section below.  
 
@@ -160,7 +160,7 @@ Clicking the _Show iTunes_ button forces the iTunes window to appear.
 
 Whenever a new track being playing or playback is resumed after pausing, the iTuner notify window is displayed. This is a picture of the notify window with its important parts noted:  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![NotifyWindow.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104992 "NotifyWindow.png")  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![NotifyWindow.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/NotifyWindow.png "NotifyWindow.png")  
 
 The current track information is obviously the most important information here. The title, artist, and album are clearly shown along with the current track position. The track position is an interactive control showing the current relative playback position. To change the current position, click and drag the position diamond and drag left or right. To the left of the position control is  
 the playback time. To the right of the position control is the remaining playback time.  
@@ -171,8 +171,8 @@ If the title, artist, or album name is not correct, double-click the field to sw
 
 In the upper-left of this panel is an icon indicating the current source library. While no icon is displayed for music play lists since that is the most common source, icons are displayed for these other sources:  
 
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SourceCD.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104984 "SourceCD.png") - currently playing a track from a CD  
-![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SourceMovie.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104985 "SourceMovie.png") - currently playing a movie  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![SourceCD.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SourceCD.png "SourceCD.png") - currently playing a track from a CD  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![SourceMovie.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/SourceMovie.png "SourceMovie.png") - currently playing a movie  
 ![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SourcePodcast.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104986 "SourcePodcast.png") - currently playing a Podcast  
 ![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SourceRadio.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104987 "SourceRadio.png") - currently playing a radio stream  
 ![Indent40.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=105042 "Indent40.png")![SourceStore.png](http://i3.codeplex.com/Download?ProjectName=ituner&DownloadId=104988 "SourceStore.png") - currently playing from the iTunes store  
