@@ -50,7 +50,8 @@ This is how it works:
 4.  When iTuner starts, it reads this UICulture configuration key and applies this setting instead of the default workstation culture.
 5.  Now I can see iTuner pseudo-translated!   
 
-    [![image](https://github.com/stevencohn/iTuner/tree/master/docs/Images/Indent40.png "image")](https://github.com/stevencohn/iTuner/tree/master/docs/Images/PseudoAboutBox.png "PseudoAboutBox")
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![LibrarianClasses.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/PseudoAboutBox.png "PseudoAboutBox.png") 
+
 6.  And to switch to real en-US English, I simply need to delete the UICulture configuration setting.
 
 > [![AboutBox](https://github.com/stevencohn/iTuner/blob/master/docs/Images/AboutBox.png "AboutBox")](https://github.com/stevencohn/iTuner/blob/master/docs/Images/AboutBox.png)
