@@ -39,7 +39,7 @@ The UI thread enqueues new scanner requests, while the Librarian patiently waits
 
 The scanners realize the IScanner interface and implement the ScannerBase class which declares an abstract Execute method that inheritors must implement.  
 
-![Indent40.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=ituner&DownloadId=106577 "Indent40.png")![LibrarianClasses.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=ituner&DownloadId=106578 "LibrarianClasses.png")  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![LibrarianClasses.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/LibrarianClasses.png "LibrarianClasses.png")  
 
 <a name="LyricsEngine"></a>
 
@@ -53,7 +53,7 @@ The lyric providers are implementations of the abstract _LyricsProviderBase_ cla
 
 As LyricEngine class executes each provider, if an error is encountered, a counter is maintained. When a particular provider raises three consecutive failures, it is removed from contention and not called again until iTuner is restarted.  
 
-![Indent40.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=ituner&DownloadId=106577 "Indent40.png")![LyricsEngineClasses.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=ituner&DownloadId=106579 "LyricsEngineClasses.png")  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![LyricsEngineClasses.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/LyricsEngineClasses.png "LyricsEngineClasses.png")  
 
 <a name="KeyManager"></a>
 
@@ -63,7 +63,7 @@ The global hotkey infrastructure has been part of Windows for quite some time. i
 
 The iTuner implementation begins with the _KeyManager_ class. Besides the mundane _RegisterHotKey_, _UnregisterHotKey_, _Load_, and _Save_ methods, the interesting part here is the use of a System.Windows.Forms.NativeWindow realized as the _DriverWindow_ class. DriverWindow overrides the WndProc method to intercept global hotkeys, identified with the WM_HOTKEY constant. Once the WM_HOTKEY Msg is recognized, the LParam is pulled apart to extract the key code and modifier flags. Finally, a KeyPressed event is raised to notify consumers - in this case the iTuner AppWindow class.  
 
-![Indent40.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=ituner&DownloadId=106577 "Indent40.png")![KeyManager.png](http://download-codeplex.sec.s-msft.com/Download?ProjectName=ituner&DownloadId=107144 "KeyManager.png")  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png")![KeyManager.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/KeyManager.png "KeyManager.png")  
 
 KeyManager is a very specific implementation intended to intercept hotkeys and notify consumers. This is not exactly fit-for-purpose for the the HotKeyEditor dialog. We also did not want to clutter this class with the mechanics necessary for interactive hotkey modication. So the _KeyTrapper_ class is specifically suited to the needs of the HotKeyEditor. KeyTrapper differs from KeyManager in that it filters special system keystrokes that would otherwise make Windows entirely inoperable, such as Esc, Up, Down, Left, Right, etc.  
 
