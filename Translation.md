@@ -1,6 +1,6 @@
 ### iTuner Translation - Help Wanted!
 
-Are you fluent in English even though it's not your primary native language? Do you know what a .NET resource file is and how to modify one? Then you may be the perfect person to help translate and localize this project. I'm looking for a few great translators for this project. You'll need access to Visual Studio 2010 and should have experience translating from English to your preferred language. This is a free hobby project so I can't offer great fortunes but I can offer immeasurable fame and recognition by placing your name on the [acknowledgements](http://ituner.codeplex.com/wikipage?title=Acknowledgements&referringTitle=Documentation "Acknowledgements") page. Thank you!  
+Are you fluent in English even though it's not your primary native language? Do you know what a .NET resource file is and how to modify one? Then you may be the perfect person to help translate and localize this project. I'm looking for a few great translators for this project. You'll need access to Visual Studio 2010 and should have experience translating from English to your preferred language. This is a free hobby project so I can't offer great fortunes but I can offer immeasurable fame and recognition by placing your name on the [acknowledgements](../Acknowledgements "Acknowledgements") page. Thank you!  
 
 Please note all copyrights belong to the project owner.  
 
@@ -50,9 +50,9 @@ This is how it works:
 4.  When iTuner starts, it reads this UICulture configuration key and applies this setting instead of the default workstation culture.
 5.  Now I can see iTuner pseudo-translated!   
 
-    [![image](http://download.codeplex.com/download?ProjectName=ituner&DownloadId=190612 "image")](http://download.codeplex.com/download?ProjectName=ituner&DownloadId=190611)
+    [![image](https://github.com/stevencohn/iTuner/tree/master/docs/Images/Indent40.png "image")](https://github.com/stevencohn/iTuner/tree/master/docs/Images/PseudoAboutBox.png "PseudoAboutBox")
 6.  And to switch to real en-US English, I simply need to delete the UICulture configuration setting.
 
-> [![AboutBox](http://download.codeplex.com/download?ProjectName=ituner&DownloadId=165644 "AboutBox")](http://download.codeplex.com/download?ProjectName=ituner&DownloadId=165643)
+> [![AboutBox](https://github.com/stevencohn/iTuner/tree/master/docs/Images/AboutBox.png "AboutBox")](https://github.com/stevencohn/iTuner/tree/master/docs/Images/AboutBox.png)
 
 _Copyright (c) 2010-2012 Steven M. Cohn. All rights reserved._
