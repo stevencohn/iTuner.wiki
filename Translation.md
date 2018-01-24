@@ -36,7 +36,7 @@ So grab the latest source code, find the [Resources.resx](http://ituner.codeplex
 
 ### en-029 and Pseduo-English
 
-What is the [Resources.en-029.resx](http://ituner.codeplex.com/SourceControl/changeset/view/52102#1062195 "Resources.en-029.resx") file and how is it generated?
+What is the [Resources.en-029.resx](https://github.com/stevencohn/iTuner/blob/master/iTuner/Properties/Resources.en-029.resx "Resources.en-029.resx") file and how is it generated?
 
 Unless there is a special need, I intend on maintaining only the most common or generic variant of each language, for example, de-DE for German, fr-FR for French, es-ES for Spanish, etc.  For English, I decided to support en-US as the default language since this is what I speak!
 
