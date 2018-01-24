@@ -53,6 +53,6 @@ This is how it works:
     [![image](https://github.com/stevencohn/iTuner/tree/master/docs/Images/Indent40.png "image")](https://github.com/stevencohn/iTuner/tree/master/docs/Images/PseudoAboutBox.png "PseudoAboutBox")
 6.  And to switch to real en-US English, I simply need to delete the UICulture configuration setting.
 
-> [![AboutBox](https://github.com/stevencohn/iTuner/tree/master/docs/Images/AboutBox.png "AboutBox")](https://github.com/stevencohn/iTuner/tree/master/docs/Images/AboutBox.png)
+> [![AboutBox](https://github.com/stevencohn/iTuner/blob/master/docs/Images/AboutBox.png "AboutBox")](https://github.com/stevencohn/iTuner/blob/master/docs/Images/AboutBox.png)
 
 _Copyright (c) 2010-2012 Steven M. Cohn. All rights reserved._
