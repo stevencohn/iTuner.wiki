@@ -32,7 +32,7 @@ Referencing resource strings from XAML is quite easy.  This is just information
 
 _Submit your work_
 
-So grab the latest source code, find the [Resources.resx](https://github.com/stevencohn/iTuner/blob/master/iTuner/Properties/Resources.resx "Resources.resx") file, copy it and rename it to include your ISO language-Culture code such as Resources.fr-FR.resx or Resources.de-DE.resx, and translate each of the non-invariant strings.  Finally, just [submit it as a patch](http://ituner.codeplex.com/SourceControl/UploadPatch.aspx "Submit a patch") and I’ll incorporate it in to the next release.
+So grab the latest source code, find the [Resources.resx](https://github.com/stevencohn/iTuner/blob/master/iTuner/Properties/Resources.resx "Resources.resx") file, copy it and rename it to include your ISO language-Culture code such as Resources.fr-FR.resx or Resources.de-DE.resx, and translate each of the non-invariant strings.  Finally, just [submit it as a PR](https://github.com/stevencohn/iTuner/pulls "Submit a PR") and I’ll incorporate it in to the next release.
 
 ### en-029 and Pseduo-English
 
