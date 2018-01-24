@@ -2,7 +2,7 @@
 
 ### Table of Contents
 
-1.  [User Guide](User Guide)
+1.  [User Guide](User-Guide)
 2.  [Design and Implementation](https://ituner.codeplex.com/wikipage?title=Design%20and%20Implementation&referringTitle=Documentation)
 3.  [Translation](https://ituner.codeplex.com/wikipage?title=Translation&referringTitle=Documentation)
 4.  [Troubleshooting](https://ituner.codeplex.com/wikipage?title=Troubleshooting&referringTitle=Documentation)
