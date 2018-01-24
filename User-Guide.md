@@ -267,7 +267,7 @@ The Export feature has two primary purposes.  First, you may export iTunes trac
 
 There are many reasons why you may want to export tracks from iTunes and copy them to another location.  For example, you may have a number of children's songs that you wish to copy onto your child's little MP3 player.  The iTuner export feature allows you to export all tracks from the current album, by the current artist, or in the current playlist to any location and in any format.  You can also create a standard index file such as in the M3U format.  
 
-![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png") ![ExportDialog2](https://github.com/stevencohn/iTuner/blob/master/docs/Images/ExportDialog2.png)  
+![Indent40.png](https://github.com/stevencohn/iTuner/blob/master/docs/Images/Indent40.png "Indent40.png") ![ExportDialog2](https://github.com/stevencohn/iTuner/blob/master/docs/Images/ExportDialog.png)  
 
 This Export dialog shows the number of tracks to be exported and the source of those tracks: album, artist, or playlist.
 
