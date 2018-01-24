@@ -18,7 +18,7 @@ Languages requested:
 
 ### How to…
 
-All iTuner resources are specified in a single file.  The [iTuner\Properties\Resources.resx](http://ituner.codeplex.com/SourceControl/changeset/view/52102#685178 "http://ituner.codeplex.com/SourceControl/changeset/view/52102#685178") file contains the master en-US strings for the application.  These resources are referenced by both C# and XAML.
+All iTuner resources are specified in a single file.  The [iTuner\Properties\Resources.resx](https://github.com/stevencohn/iTuner/blob/master/iTuner/Properties/Resources.resx "Resources.resx") file contains the master en-US strings for the application.  These resources are referenced by both C# and XAML.
 
 _Invariant Resources_
 
@@ -32,7 +32,7 @@ Referencing resource strings from XAML is quite easy.  This is just information
 
 _Submit your work_
 
-So grab the latest source code, find the [Resources.resx](http://ituner.codeplex.com/SourceControl/changeset/view/52102#685178 "http://ituner.codeplex.com/SourceControl/changeset/view/52102#685178") file, copy it and rename it to include your ISO language-Culture code such as Resources.fr-FR.resx or Resources.de-DE.resx, and translate each of the non-invariant strings.  Finally, just [submit it as a patch](http://ituner.codeplex.com/SourceControl/UploadPatch.aspx "Submit a patch") and I’ll incorporate it in to the next release.
+So grab the latest source code, find the [Resources.resx](https://github.com/stevencohn/iTuner/blob/master/iTuner/Properties/Resources.resx "Resources.resx") file, copy it and rename it to include your ISO language-Culture code such as Resources.fr-FR.resx or Resources.de-DE.resx, and translate each of the non-invariant strings.  Finally, just [submit it as a patch](http://ituner.codeplex.com/SourceControl/UploadPatch.aspx "Submit a patch") and I’ll incorporate it in to the next release.
 
 ### en-029 and Pseduo-English
 
